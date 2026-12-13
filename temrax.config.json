@@ -109,7 +109,7 @@
   },
   "evidence": {
     "verify": {
-      "effectLevel": "observing",
+      "effectLevel": "required",
       "stateDir": "verify"
     },
     "stack": {
@@ -121,7 +121,7 @@
     }
   },
   "operation": {
-    "mode": "single-user"
+    "mode": "team"
   },
   "review": {
     "familyPolicy": [
@@ -280,10 +280,10 @@
   "mergeGovernance": {
     "approvers": ["temrax-approver"],
     "verdict": {
-      "effectLevel": "observing"
+      "effectLevel": "required"
     },
     "gate": {
-      "effectLevel": "observing"
+      "effectLevel": "required"
     }
   },
   "delivery": {
@@ -350,6 +350,13 @@
         "date": "2026-12-09",
         "evidence": "docs/delivery/self-hosting.md",
         "decision": "owner decision for M7 cut 1, stage 1a, pin pin-9, pull request 163"
+      },
+      {
+        "component": "queue-gate",
+        "stage": "required",
+        "date": "2026-12-13",
+        "evidence": "docs/delivery/github-team.md",
+        "decision": "team case repository for the live GitHub team case (M7.18), owner setup 2026-12-13"
       }
     ]
   }

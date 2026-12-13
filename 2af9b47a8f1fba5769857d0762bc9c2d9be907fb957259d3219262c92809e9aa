@@ -1,0 +1,1 @@
+{"authorizer":{"profile":null,"role":"architect"},"criteria":[],"kind":"contract-head","package":"M7.18L-app","previous":null,"protective":false,"revision":1,"risks":[],"schemaVersion":2,"scope":["docs/team-case/app.md"],"surfaces":[{"baseline":["docs/design/bot-accounts.md"],"criterion":null,"id":"account-reference","mode":"owner","paths":["docs/design/bot-accounts.md"]}]}
